@@ -67,7 +67,7 @@
       })();
     </script>
 
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=20261130-3" />
 
     <!-- GoatCounter config. Must be defined BEFORE the count.js script loads.
          - allow_local: kept off so localhost / private IPs never count, even
@@ -117,8 +117,8 @@
       <div class="nav-links">
         <a href="#impact">Impact</a>
         <a href="#roles">Focus</a>
-        <a href="#quality-model">Model</a>
         <a href="#agent-architecture">Architecture</a>
+        <a href="#quality-model">AI Quality</a>
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
@@ -142,8 +142,8 @@
     <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
       <a href="#impact">Impact</a>
       <a href="#roles">Focus</a>
-      <a href="#quality-model">Model</a>
-        <a href="#agent-architecture">Architecture</a>
+      <a href="#agent-architecture">Architecture</a>
+        <a href="#quality-model">AI Quality</a>
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
@@ -260,42 +260,42 @@
         <div class="bento bento--capabilities reveal" style="--reveal-delay: 60ms">
           <article class="bento-card">
             <div class="bento-card-top">
-              <span class="bento-icon" aria-hidden="true">◇</span>
+              <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="6" rx="2"/><rect x="3" y="15" width="18" height="6" rx="2"/><path d="M12 9v6"/></svg></span>
             </div>
             <h3>AI platform engineering</h3>
             <p>Full-stack development, agent orchestration, knowledge retrieval, and MCP integrations.</p>
           </article>
           <article class="bento-card">
             <div class="bento-card-top">
-              <span class="bento-icon" aria-hidden="true">◈</span>
+              <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg></span>
             </div>
             <h3>AI assurance &amp; governance</h3>
             <p>LLM evaluation, human oversight, evidence traceability, and secure AI workflows.</p>
           </article>
           <article class="bento-card">
             <div class="bento-card-top">
-              <span class="bento-icon" aria-hidden="true">◎</span>
+              <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>
             </div>
             <h3>Quality engineering</h3>
             <p>Scalable automation frameworks, test architecture, API validation, and release readiness.</p>
           </article>
           <article class="bento-card">
             <div class="bento-card-top">
-              <span class="bento-icon" aria-hidden="true">↗</span>
+              <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 10 11l4 4 6-9M14 6h6v6"/></svg></span>
             </div>
             <h3>Engineering productivity</h3>
             <p>CI/CD optimization, developer tooling, intelligent failure analysis, and observability.</p>
           </article>
           <article class="bento-card">
             <div class="bento-card-top">
-              <span class="bento-icon" aria-hidden="true">✧</span>
+              <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M17 4a3 3 0 0 1 0 6m1 4a5 5 0 0 1 3 5"/></svg></span>
             </div>
             <h3>Technical leadership</h3>
             <p>Architecture decisions, engineering standards, code reviews, mentoring, and technical hiring.</p>
           </article>
           <article class="bento-card">
             <div class="bento-card-top">
-              <span class="bento-icon" aria-hidden="true">⊙</span>
+              <span class="bento-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
             </div>
             <h3>Strategy &amp; delivery</h3>
             <p>Technical roadmaps, backlog prioritization, agile delivery, and stakeholder alignment.</p>
@@ -303,11 +303,83 @@
         </div>
       </section>
 
+      <section class="section" id="agent-architecture" aria-labelledby="architecture-title">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">02</span> AI systems design</p>
+          <h2 id="architecture-title">AI agent orchestration architecture</h2>
+          <p class="section-desc">A conceptual reference architecture for reliable, secure enterprise agent workflows. Explore each layer to see its responsibilities.</p>
+        </div>
+        <div class="agent-architecture ai-model-card reveal">
+          <div class="agent-flow">
+            <details class="agent-node">
+              <summary><strong>Engineering workspace</strong><small>User intent · React · API</small></summary>
+              <p>Capture the user objective, identity, constraints and expected deliverables.</p>
+            </details>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <details class="agent-node agent-node--primary">
+              <summary><strong>Agent orchestration</strong><small>Routing · planning · execution state</small></summary>
+              <p>Select the appropriate workflow, coordinate agent execution, manage dependencies, retries and checkpoints.</p>
+            </details>
+            <div class="agent-fork" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="agent-branch">
+            <details class="agent-node">
+              <summary><strong>Analysis agents</strong><small>Requirements · risk</small></summary>
+              <p>Interpret requirements and identify gaps and risks.</p>
+            </details>
+            <details class="agent-node">
+              <summary><strong>Generation agents</strong><small>Design · artifacts</small></summary>
+              <p>Produce test designs and executable artifacts using approved context.</p>
+            </details>
+            <details class="agent-node">
+              <summary><strong>Execution agents</strong><small>Tools · diagnostics</small></summary>
+              <p>Run authorized tools and collect execution evidence.</p>
+            </details>
+            </div>
+            <div class="agent-fork agent-fork--merge" aria-hidden="true"><i></i><i></i><i></i></div>
+            <details class="agent-node agent-node--gate">
+              <summary><strong>Evaluation &amp; validation</strong><small>Deterministic checks · LLM evaluation</small></summary>
+              <p>Validate artifacts against requirements, source evidence and quality thresholds. Route failed checks for revision.</p>
+            </details>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <details class="agent-node agent-node--human">
+              <summary><strong>Human review &amp; approval</strong><small>Evidence · decision · sign-off</small></summary>
+              <p>Present evidence and uncertainty for accountable approval or rejection before consequential actions.</p>
+            </details>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <details class="agent-node">
+              <summary><strong>Approved outputs</strong><small>Versioned artifacts · traceability</small></summary>
+              <p>Publish approved results with source references, execution evidence and decision history.</p>
+            </details>
+            <div class="agent-feedback">↺ Feedback: failed checks and reviewer feedback return to orchestration for revision.</div>
+          </div>
+          <aside class="agent-services" aria-label="Cross-cutting services">
+            <h3>Shared platform services</h3><p class="agent-service-note">Available across the workflow</p>
+            <details class="agent-node">
+              <summary><strong>Knowledge &amp; context</strong><small>Retrieval · evidence registry</small></summary>
+              <p>Retrieve authorized source material and preserve provenance and version history.</p>
+            </details>
+            <details class="agent-node">
+              <summary><strong>MCP &amp; tool integration</strong><small>Connectors · tool contracts</small></summary>
+              <p>Expose approved capabilities through controlled interfaces and validate tool inputs and outputs.</p>
+            </details>
+            <details class="agent-node">
+              <summary><strong>Security &amp; governance</strong><small>Identity · access · data protection</small></summary>
+              <p>Enforce per-user access, fail closed when authorization is uncertain, and protect sensitive data.</p>
+            </details>
+            <details class="agent-node">
+              <summary><strong>Observability</strong><small>Traces · metrics · evaluation history</small></summary>
+              <p>Track execution, failures, latency and evaluation outcomes to support debugging and improvement.</p>
+            </details>
+            <p class="agent-service-note">These capabilities support every stage of the workflow, not just a single execution step.</p>
+          <div class="agent-principles"><h3>Design principles</h3><ul><li>Least-privilege tool access</li><li>Evidence-backed decisions</li><li>Bounded retries and recovery</li><li>Accountable human oversight</li></ul></div></aside>
+        </div>
+      </section>
+
       <section class="section" id="quality-model">
         <div class="ai-model-layout">
           <div class="ai-model-main">
             <div class="ai-model-intro reveal">
-              <p class="eyebrow"><span class="eyebrow-num">02</span> AI testing strategy</p>
+              <p class="eyebrow"><span class="eyebrow-num">03</span> AI testing strategy</p>
               <h2>The AI testing pyramid</h2>
               <p>
                 AI quality extends the traditional test pyramid. Deterministic engineering remains the
@@ -340,7 +412,7 @@
                   <span class="ai-pyramid-copy"><strong>Prompt, RAG &amp; agent validation</strong><small>Context · retrieval · tool behavior</small></span>
                 </div>
                 <div class="ai-pyramid-layer ai-pyramid-layer--integration">
-                  <span class="ai-pyramid-index">02</span>
+                  <span class="ai-pyramid-index">03</span>
                   <span class="ai-pyramid-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24"><path d="m9.5 14.5 5-5M7 17H5.5a4.5 4.5 0 0 1 0-9H9M15 7h3.5a4.5 4.5 0 0 1 0 9H15"/></svg>
                   </span>
@@ -389,78 +461,6 @@
               </div>
             </aside>
           </div>
-        </div>
-      </section>
-
-      <section class="section" id="agent-architecture" aria-labelledby="architecture-title">
-        <div class="section-head reveal">
-          <p class="eyebrow"><span class="eyebrow-num">03</span> AI systems design</p>
-          <h2 id="architecture-title">AI agent orchestration architecture</h2>
-          <p class="section-desc">A conceptual reference architecture for reliable, secure enterprise agent workflows. Explore each layer to see its responsibilities.</p>
-        </div>
-        <div class="agent-architecture ai-model-card reveal">
-          <div class="agent-flow">
-            <details class="agent-node ">
-              <summary><strong>Request &amp; intent</strong><small>Workspace · API · requirements</small></summary>
-              <p>Capture the user objective, identity, constraints and expected deliverables.</p>
-            </details>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
-            <details class="agent-node agent-node--primary">
-              <summary><strong>Orchestration &amp; state</strong><small>Routing · planning · execution state</small></summary>
-              <p>Select the appropriate workflow, coordinate agent execution, manage dependencies, retries and checkpoints.</p>
-            </details>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
-            <div class="agent-branch">
-            <details class="agent-node ">
-              <summary><strong>Analysis agents</strong><small>Requirements · risk</small></summary>
-              <p>Interpret requirements and identify gaps and risks.</p>
-            </details>
-            <details class="agent-node ">
-              <summary><strong>Generation agents</strong><small>Design · artifacts</small></summary>
-              <p>Produce test designs and executable artifacts using approved context.</p>
-            </details>
-            <details class="agent-node ">
-              <summary><strong>Execution agents</strong><small>Tools · diagnostics</small></summary>
-              <p>Run authorized tools and collect execution evidence.</p>
-            </details>
-            </div>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
-            <details class="agent-node ">
-              <summary><strong>Evaluation &amp; validation</strong><small>Deterministic checks · LLM evaluation</small></summary>
-              <p>Validate artifacts against requirements, source evidence and quality thresholds. Route failed checks for revision.</p>
-            </details>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
-            <details class="agent-node ">
-              <summary><strong>Human review &amp; approval</strong><small>Evidence · decision · sign-off</small></summary>
-              <p>Present evidence and uncertainty for accountable approval or rejection before consequential actions.</p>
-            </details>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
-            <details class="agent-node ">
-              <summary><strong>Approved outputs</strong><small>Versioned artifacts · traceability</small></summary>
-              <p>Publish approved results with source references, execution evidence and decision history.</p>
-            </details>
-            <div class="agent-feedback">↺ Feedback: failed checks and reviewer feedback return to orchestration for revision.</div>
-          </div>
-          <aside class="agent-services" aria-label="Cross-cutting services">
-            <h3>Shared services</h3>
-            <details class="agent-node ">
-              <summary><strong>Knowledge &amp; context</strong><small>Retrieval · evidence registry</small></summary>
-              <p>Retrieve authorized source material and preserve provenance and version history.</p>
-            </details>
-            <details class="agent-node ">
-              <summary><strong>MCP &amp; tool integration</strong><small>Connectors · tool contracts</small></summary>
-              <p>Expose approved capabilities through controlled interfaces and validate tool inputs and outputs.</p>
-            </details>
-            <details class="agent-node ">
-              <summary><strong>Security &amp; governance</strong><small>Identity · access · data protection</small></summary>
-              <p>Enforce per-user access, fail closed when authorization is uncertain, and protect sensitive data.</p>
-            </details>
-            <details class="agent-node ">
-              <summary><strong>Observability</strong><small>Traces · metrics · evaluation history</small></summary>
-              <p>Track execution, failures, latency and evaluation outcomes to support debugging and improvement.</p>
-            </details>
-            <p class="agent-service-note">These capabilities support every stage of the workflow, not just a single execution step.</p>
-          </aside>
         </div>
       </section>
 
