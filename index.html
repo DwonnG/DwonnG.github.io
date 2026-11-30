@@ -67,7 +67,7 @@
       })();
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=20261130-3" />
+    <link rel="stylesheet" href="styles.css?v=20261130-5" />
 
     <!-- GoatCounter config. Must be defined BEFORE the count.js script loads.
          - allow_local: kept off so localhost / private IPs never count, even
@@ -311,67 +311,65 @@
         </div>
         <div class="agent-architecture ai-model-card reveal">
           <div class="agent-flow">
-            <details class="agent-node">
+            <details class="agent-node agent-node--workspace">
               <summary><strong>Engineering workspace</strong><small>User intent · React · API</small></summary>
               <p>Capture the user objective, identity, constraints and expected deliverables.</p>
             </details>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <div class="agent-arrow" aria-hidden="true"></div>
             <details class="agent-node agent-node--primary">
-              <summary><strong>Agent orchestration</strong><small>Routing · planning · execution state</small></summary>
+              <summary><strong>Agent orchestration</strong><small>Routing · Planning · State management</small></summary>
               <p>Select the appropriate workflow, coordinate agent execution, manage dependencies, retries and checkpoints.</p>
             </details>
             <div class="agent-fork" aria-hidden="true"><i></i><i></i><i></i></div>
             <div class="agent-branch">
-            <details class="agent-node">
-              <summary><strong>Analysis agents</strong><small>Requirements · risk</small></summary>
-              <p>Interpret requirements and identify gaps and risks.</p>
-            </details>
-            <details class="agent-node">
-              <summary><strong>Generation agents</strong><small>Design · artifacts</small></summary>
-              <p>Produce test designs and executable artifacts using approved context.</p>
-            </details>
-            <details class="agent-node">
-              <summary><strong>Execution agents</strong><small>Tools · diagnostics</small></summary>
-              <p>Run authorized tools and collect execution evidence.</p>
-            </details>
+              <details class="agent-node">
+                <summary><strong>Analysis</strong><small>Requirements</small></summary>
+                <p>Interpret requirements and identify gaps and risks.</p>
+              </details>
+              <details class="agent-node">
+                <summary><strong>Generation</strong><small>Artifacts</small></summary>
+                <p>Produce test designs and executable artifacts using approved context.</p>
+              </details>
+              <details class="agent-node">
+                <summary><strong>Execution</strong><small>Tools &amp; actions</small></summary>
+                <p>Run authorized tools and collect execution evidence.</p>
+              </details>
             </div>
             <div class="agent-fork agent-fork--merge" aria-hidden="true"><i></i><i></i><i></i></div>
+            <section class="agent-services" aria-labelledby="agent-services-title">
+              <h3 id="agent-services-title">Shared platform services</h3>
+              <div class="agent-service-grid">
+                <details class="agent-service">
+                  <summary>Knowledge</summary>
+                  <p>Retrieve authorized source material and provide relevant context.</p>
+                </details>
+                <details class="agent-service">
+                  <summary>MCP tools</summary>
+                  <p>Expose approved capabilities through controlled interfaces and validate tool inputs and outputs.</p>
+                </details>
+                <details class="agent-service">
+                  <summary>Evidence</summary>
+                  <p>Preserve source references, execution evidence, version history and review decisions.</p>
+                </details>
+                <details class="agent-service">
+                  <summary>Security</summary>
+                  <p>Enforce per-user access, fail closed when authorization is uncertain, and protect sensitive data.</p>
+                </details>
+              </div>
+            </section>
+            <div class="agent-arrow" aria-hidden="true"></div>
             <details class="agent-node agent-node--gate">
               <summary><strong>Evaluation &amp; validation</strong><small>Deterministic checks · LLM evaluation</small></summary>
               <p>Validate artifacts against requirements, source evidence and quality thresholds. Route failed checks for revision.</p>
             </details>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <div class="agent-arrow" aria-hidden="true"></div>
             <details class="agent-node agent-node--human">
-              <summary><strong>Human review &amp; approval</strong><small>Evidence · decision · sign-off</small></summary>
-              <p>Present evidence and uncertainty for accountable approval or rejection before consequential actions.</p>
+              <summary><strong>Human review &amp; approval</strong><small>Evidence · Feedback · Approved outputs</small></summary>
+              <p>Present evidence and uncertainty for accountable approval. Publish approved outputs with source references and decision history. Send reviewer feedback back to orchestration for revision.</p>
             </details>
-            <div class="agent-arrow" aria-hidden="true">↓</div>
-            <details class="agent-node">
-              <summary><strong>Approved outputs</strong><small>Versioned artifacts · traceability</small></summary>
-              <p>Publish approved results with source references, execution evidence and decision history.</p>
-            </details>
-            <div class="agent-feedback">↺ Feedback: failed checks and reviewer feedback return to orchestration for revision.</div>
+            <div class="agent-feedback" aria-hidden="true"></div>
+            <p class="agent-caption">Continuous feedback · Governance · Observability</p>
           </div>
-          <aside class="agent-services" aria-label="Cross-cutting services">
-            <h3>Shared platform services</h3><p class="agent-service-note">Available across the workflow</p>
-            <details class="agent-node">
-              <summary><strong>Knowledge &amp; context</strong><small>Retrieval · evidence registry</small></summary>
-              <p>Retrieve authorized source material and preserve provenance and version history.</p>
-            </details>
-            <details class="agent-node">
-              <summary><strong>MCP &amp; tool integration</strong><small>Connectors · tool contracts</small></summary>
-              <p>Expose approved capabilities through controlled interfaces and validate tool inputs and outputs.</p>
-            </details>
-            <details class="agent-node">
-              <summary><strong>Security &amp; governance</strong><small>Identity · access · data protection</small></summary>
-              <p>Enforce per-user access, fail closed when authorization is uncertain, and protect sensitive data.</p>
-            </details>
-            <details class="agent-node">
-              <summary><strong>Observability</strong><small>Traces · metrics · evaluation history</small></summary>
-              <p>Track execution, failures, latency and evaluation outcomes to support debugging and improvement.</p>
-            </details>
-            <p class="agent-service-note">These capabilities support every stage of the workflow, not just a single execution step.</p>
-          <div class="agent-principles"><h3>Design principles</h3><ul><li>Least-privilege tool access</li><li>Evidence-backed decisions</li><li>Bounded retries and recovery</li><li>Accountable human oversight</li></ul></div></aside>
         </div>
       </section>
 
