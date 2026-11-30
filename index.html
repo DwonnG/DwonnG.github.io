@@ -118,6 +118,7 @@
         <a href="#impact">Impact</a>
         <a href="#roles">Focus</a>
         <a href="#quality-model">Model</a>
+        <a href="#agent-architecture">Architecture</a>
         <a href="#work">Work</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
@@ -142,6 +143,7 @@
       <a href="#impact">Impact</a>
       <a href="#roles">Focus</a>
       <a href="#quality-model">Model</a>
+        <a href="#agent-architecture">Architecture</a>
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#contact">Contact</a>
@@ -379,9 +381,81 @@
         </div>
       </section>
 
+      <section class="section" id="agent-architecture" aria-labelledby="architecture-title">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-num">03</span> AI systems design</p>
+          <h2 id="architecture-title">AI agent orchestration architecture</h2>
+          <p class="section-desc">A conceptual reference architecture for reliable, secure enterprise agent workflows. Explore each layer to see its responsibilities.</p>
+        </div>
+        <div class="agent-architecture ai-model-card reveal">
+          <div class="agent-flow">
+            <details class="agent-node ">
+              <summary><strong>Request &amp; intent</strong><small>Workspace · API · requirements</small></summary>
+              <p>Capture the user objective, identity, constraints and expected deliverables.</p>
+            </details>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <details class="agent-node agent-node--primary">
+              <summary><strong>Orchestration &amp; state</strong><small>Routing · planning · execution state</small></summary>
+              <p>Select the appropriate workflow, coordinate agent execution, manage dependencies, retries and checkpoints.</p>
+            </details>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <div class="agent-branch">
+            <details class="agent-node ">
+              <summary><strong>Analysis agents</strong><small>Requirements · risk</small></summary>
+              <p>Interpret requirements and identify gaps and risks.</p>
+            </details>
+            <details class="agent-node ">
+              <summary><strong>Generation agents</strong><small>Design · artifacts</small></summary>
+              <p>Produce test designs and executable artifacts using approved context.</p>
+            </details>
+            <details class="agent-node ">
+              <summary><strong>Execution agents</strong><small>Tools · diagnostics</small></summary>
+              <p>Run authorized tools and collect execution evidence.</p>
+            </details>
+            </div>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <details class="agent-node ">
+              <summary><strong>Evaluation &amp; validation</strong><small>Deterministic checks · LLM evaluation</small></summary>
+              <p>Validate artifacts against requirements, source evidence and quality thresholds. Route failed checks for revision.</p>
+            </details>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <details class="agent-node ">
+              <summary><strong>Human review &amp; approval</strong><small>Evidence · decision · sign-off</small></summary>
+              <p>Present evidence and uncertainty for accountable approval or rejection before consequential actions.</p>
+            </details>
+            <div class="agent-arrow" aria-hidden="true">↓</div>
+            <details class="agent-node ">
+              <summary><strong>Approved outputs</strong><small>Versioned artifacts · traceability</small></summary>
+              <p>Publish approved results with source references, execution evidence and decision history.</p>
+            </details>
+            <div class="agent-feedback">↺ Feedback: failed checks and reviewer feedback return to orchestration for revision.</div>
+          </div>
+          <aside class="agent-services" aria-label="Cross-cutting services">
+            <h3>Shared services</h3>
+            <details class="agent-node ">
+              <summary><strong>Knowledge &amp; context</strong><small>Retrieval · evidence registry</small></summary>
+              <p>Retrieve authorized source material and preserve provenance and version history.</p>
+            </details>
+            <details class="agent-node ">
+              <summary><strong>MCP &amp; tool integration</strong><small>Connectors · tool contracts</small></summary>
+              <p>Expose approved capabilities through controlled interfaces and validate tool inputs and outputs.</p>
+            </details>
+            <details class="agent-node ">
+              <summary><strong>Security &amp; governance</strong><small>Identity · access · data protection</small></summary>
+              <p>Enforce per-user access, fail closed when authorization is uncertain, and protect sensitive data.</p>
+            </details>
+            <details class="agent-node ">
+              <summary><strong>Observability</strong><small>Traces · metrics · evaluation history</small></summary>
+              <p>Track execution, failures, latency and evaluation outcomes to support debugging and improvement.</p>
+            </details>
+            <p class="agent-service-note">These capabilities support every stage of the workflow, not just a single execution step.</p>
+          </aside>
+        </div>
+      </section>
+
       <section class="section" id="work">
         <div class="section-head reveal">
-          <p class="eyebrow"><span class="eyebrow-num">03</span> Featured work</p>
+          <p class="eyebrow"><span class="eyebrow-num">04</span> Featured work</p>
           <h2>Built in the open</h2>
         </div>
         <div class="projects-wrap">
@@ -605,7 +679,7 @@
 
       <section class="section" id="experience">
         <div class="section-head reveal">
-          <p class="eyebrow"><span class="eyebrow-num">04</span> Experience</p>
+          <p class="eyebrow"><span class="eyebrow-num">05</span> Experience</p>
           <h2>Career timeline</h2>
         </div>
 
@@ -885,7 +959,7 @@
 <section class="section" id="skills">
   <div class="section-head reveal">
     <p class="eyebrow">
-      <span class="eyebrow-num">05</span> Toolkit
+      <span class="eyebrow-num">06</span> Toolkit
     </p>
     <h2>Technical depth</h2>
   </div>
@@ -1021,7 +1095,7 @@
 
       <section class="section" id="praise">
         <div class="section-head reveal">
-          <p class="eyebrow"><span class="eyebrow-num">06</span> Praise</p>
+          <p class="eyebrow"><span class="eyebrow-num">07</span> Praise</p>
           <h2>What people say</h2>
         </div>
         <div class="testimonial-grid reveal" style="--reveal-delay: 40ms">
@@ -1274,7 +1348,7 @@
 
       <section class="section section--background reveal">
         <div class="section-head reveal">
-          <p class="eyebrow"><span class="eyebrow-num">07</span> Background</p>
+          <p class="eyebrow"><span class="eyebrow-num">08</span> Background</p>
           <h2>Education &amp; recognition</h2>
         </div>
         <div class="background-grid">
