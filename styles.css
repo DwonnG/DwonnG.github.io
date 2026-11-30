@@ -2872,3 +2872,14 @@ body[data-portrait="on"] .hero-portrait {
   .nav-links a { font-size: .8rem; }
   .top-nav { gap: .5rem; padding-inline: 1rem; }
 }
+
+/* Leadership capabilities: equal-width responsive cards */
+.bento--capabilities {
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 560px) {
+  .bento--capabilities { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .bento--capabilities { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
